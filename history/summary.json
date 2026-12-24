@@ -13,7 +13,7 @@
     "time": 3163,
     "timeDay": 309,
     "timeWeek": 9319,
-    "timeMonth": 9377,
+    "timeMonth": 9681,
     "timeYear": 4031,
     "dailyMinutesDown": {}
   },
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.qsim.t.u-tokyo.ac.jp.ico",
     "slug": "nakayama-group",
     "status": "up",
-    "uptime": "99.82%",
+    "uptime": "99.83%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -31,7 +31,7 @@
     "time": 2829,
     "timeDay": 3731,
     "timeWeek": 3972,
-    "timeMonth": 3910,
+    "timeMonth": 3936,
     "timeYear": 2762,
     "dailyMinutesDown": {
       "2026-02-07": 28,
@@ -71,7 +71,7 @@
     "time": 3130,
     "timeDay": 3402,
     "timeWeek": 3627,
-    "timeMonth": 3154,
+    "timeMonth": 3174,
     "timeYear": 3116,
     "dailyMinutesDown": {
       "2026-02-07": 28,
@@ -116,16 +116,16 @@
     "url": "https://www.chemsys.t.u-tokyo.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/www.chemsys.t.u-tokyo.ac.jp.ico",
     "slug": "chemsys",
-    "status": "up",
-    "uptime": "9.31%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "9.35%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "15.58%",
+    "uptimeYear": "15.66%",
     "time": 1505,
     "timeDay": 1335,
     "timeWeek": 1804,
-    "timeMonth": 1495,
+    "timeMonth": 1492,
     "timeYear": 1505,
     "dailyMinutesDown": {
       "2026-10-28": 441,
@@ -435,7 +435,8 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-25": 1440,
+      "2026-12-24": 0
     }
   }
 ]
